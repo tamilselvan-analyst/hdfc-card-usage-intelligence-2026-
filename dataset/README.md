@@ -85,7 +85,7 @@ The screenshots below are extracted from pages 10–13 of the supplied presentat
 
 ### 01 · Executive Overview
 
-![Executive Overview dashboard](05_ScreenShot_file/1.executive.jpeg)
+![Executive Overview dashboard](https://raw.githubusercontent.com/tamilselvan-analyst/hdfc-card-usage-intelligence-2026-/main/dataset/05_ScreenShot_file/1.executive.jpeg)
 
 **Question:** How big is the card portfolio, and how is it changing?
 
