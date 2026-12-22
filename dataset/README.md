@@ -102,7 +102,7 @@ Credit and debit card spend, monthly comparisons, spend per card, average ticket
 
 ### 03 · Digital Channel Insights
 
-![Digital Channel Insights](05_ScreenShot_file/Page3_Digital_Channel_Insights.jpg)
+dataset/05_ScreenShot_file/3.Digital.jpg
 
 **Question:** Are payments happening online, at POS, or as cash withdrawals?
 
