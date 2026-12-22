@@ -85,8 +85,7 @@ The screenshots below are extracted from pages 10–13 of the supplied presentat
 
 ### 01 · Executive Overview
 
-![Executive Overview dashboard](05_ScreenShot_file/page1_Executive_overview.jpeg)
-
+dataset/05_ScreenShot_file/page1_Executive _overview .jpeg
 **Question:** How big is the card portfolio, and how is it changing?
 
 Overall credit/debit card volumes, monthly trends, spending, ATM withdrawals, and key highlights.
