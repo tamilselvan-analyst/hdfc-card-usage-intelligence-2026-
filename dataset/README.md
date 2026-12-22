@@ -85,7 +85,7 @@ The screenshots below are extracted from pages 10–13 of the supplied presentat
 
 ### 01 · Executive Overview
 
-https://github.com/tamilselvan-analyst/hdfc-card-usage-intelligence-2026-/blob/main/dataset/05_ScreenShot_file/1.exceutive%20.jpg
+<img src="05_ScreenShot_file/1.executive.jpg" width="100%">
 
 
 **Question:** How big is the card portfolio, and how is it changing?
@@ -94,7 +94,7 @@ Overall credit/debit card volumes, monthly trends, spending, ATM withdrawals, an
 
 ### 02 · Spend and Usage Analysis
 
-![Spend and Usage Analysis](05_ScreenShot_file/Page2_Spend_and_Usage_Analysis.jpg)
+<img src="05_ScreenShot_file/2.spend.jpg" width="100%">
 
 **Question:** How much value does each card generate?
 
@@ -102,7 +102,7 @@ Credit and debit card spend, monthly comparisons, spend per card, average ticket
 
 ### 03 · Digital Channel Insights
 
-dataset/05_ScreenShot_file/3.Digital.jpg
+<img src="05_ScreenShot_file/3.Digital.jpg" width="100%">
 
 **Question:** Are payments happening online, at POS, or as cash withdrawals?
 
@@ -110,7 +110,7 @@ Online and POS spend, online share, monthly changes, and ATM cash metrics.
 
 ### 04 · Peer Bank Benchmarking
 
-![Peer Bank Benchmarking](05_ScreenShot_file/Page4_Peer_Bank_Benchmarking.jpg)
+<img src="05_ScreenShot_file/4.peer.jpg" width="100%">
 
 **Question:** How does HDFC perform against major peers?
 
