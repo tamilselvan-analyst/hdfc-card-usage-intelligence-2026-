@@ -93,8 +93,7 @@ Overall credit/debit card volumes, monthly trends, spending, ATM withdrawals, an
 
 ### 02 · Spend and Usage Analysis
 
-![Spend and Usage Analysis dashboard](<img width="2576" height="1159" alt="Page2_Spend_and_Usage_Analysis" src="https://github.com/user-attachments/assets/2b79128a-46c6-46b0-ae6b-16f36723747a" />
-)
+![Spend and Usage Analysis](05_ScreenShot_file/Page2_Spend_and_Usage_Analysis.jpg)
 
 **Question:** How much value does each card generate?
 
@@ -102,8 +101,7 @@ Credit and debit card spend, monthly comparisons, spend per card, average ticket
 
 ### 03 · Digital Channel Insights
 
-![Digital Channel Insights dashboard](<img width="2576" height="1159" alt="Page3_Digital_Channel_Insights" src="https://github.com/user-attachments/assets/e19eb5d2-8be9-4503-9421-782783608e30" />
-)
+![Digital Channel Insights](05_ScreenShot_file/Page3_Digital_Channel_Insights.jpg)
 
 **Question:** Are payments happening online, at POS, or as cash withdrawals?
 
@@ -111,8 +109,7 @@ Online and POS spend, online share, monthly changes, and ATM cash metrics.
 
 ### 04 · Peer Bank Benchmarking
 
-![Peer Bank Benchmarking dashboard](<img width="2576" height="1159" alt="Page4_Peer_Bank_Benchmarking" src="https://github.com/user-attachments/assets/cd8b5cd9-2f76-4bbc-a4cc-16a3435da9ce" />
-)
+![Peer Bank Benchmarking](05_ScreenShot_file/Page4_Peer_Bank_Benchmarking.jpg)
 
 **Question:** How does HDFC perform against major peers?
 
