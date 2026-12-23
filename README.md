@@ -85,7 +85,7 @@ The screenshots below are extracted from pages 10–13 of the supplied presentat
 
 ### 01 · Executive Overview
 
-![Executive Overview dashboard](images/executive-overview.png)
+![Preview](Screen%20shot/1.preview%20image.jpg)
 
 **Question:** How big is the card portfolio, and how is it changing?
 
